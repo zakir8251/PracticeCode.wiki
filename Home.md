@@ -1,3 +1,7 @@
+# **Handy Unix/Linux Shell commands**
+### Find and Replace recursively in multiple files
+$find . -type f -exec sed -i 's/string1/string2/g' {} +
+
 # **GIT - Handy GIT commands**
 * git format-patch -<n> -o <path> : Create individual patches of last n commits 
 * git reset --hard/soft <commit-id> : reset to a particular commit
